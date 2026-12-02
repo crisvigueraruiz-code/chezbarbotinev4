@@ -1,0 +1,13 @@
+# Dependencias
+node_modules/
+/dist
+
+# Entorno
+.env*
+.vite
+
+# Netlify
+.netlify/functions/*.cache*
+
+# OS
+.DS_Store

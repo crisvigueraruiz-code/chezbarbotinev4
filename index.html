@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Chez Barbotine - Asociación cultural para la creatividad y el arte. Talleres de cerámica, clases de baile, fotografía creativa y eventos culturales en un espacio inspirador." />
+    <meta name="keywords" content "asociación, cultural, cerámica, baile, fotografía, talleres, eventos, arte, barbotine">
+    <meta name="author" content="Chez Barbotine Asociación">
+    <meta property="og:title" content="Chez Barbotine - Asociación Cultural" />
+    <meta property="og:description" content="Asociación cultural para la creatividad y el arte. Talleres, clases y eventos creativos." />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://chezbarbotine.vercel.app" />
+    <meta property="og:image" content="https://images.unsplash.com/photo-1469474966245-6311d63d02dc?w=1200&h=630&fit=crop" />
+    <meta property="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Chez Barbotine - Asociación Cultural" />
+    <meta name="twitter:description" content="Asociación cultural para la creatividad y el arte." />
+    <title>Chez Barbotine - Asociación Cultural</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              primary: "#2c7a7b",
+              accent: "#ed64a6",
+            },
+          },
+        },
+      };
+    </script>
+    <style>
+      :root {
+        --background: #fafafa;
+        --foreground: #111827;
+      }
+      body {
+        font-family: "Inter", sans-serif;
+        background: var(--background);
+        color: var(--foreground);
+      }
+      .video-bg {
+        position: fixed;
+        inset: 0;
+        z-index: -1;
+        overflow: hidden;
+      }
+      .video-bg video {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        filter: brightness(0.4);
+      }
+      .hero-overlay {
+        position: absolute;
+        inset: 0;
+        background: linear-gradient(
+          180deg,
+          rgba(0, 0, 0, 0.5) 0%,
+          rgba(44, 122, 123, 0.6) 100%
+        );
+      }
+      .btn-primary {
+        @apply bg-primary text-white px-6 py-3 rounded-full font-medium hover:bg-primary/90 transition-colors;
+      }
+      .btn-secondary {
+        @apply bg-white text-primary px-6 py-3 rounded-full font-medium hover:bg-gray-100 transition-colors;
+      }
+      .section-padding {
+        @apply py-16 md:py-24;
+      }
+      .animate-fade-in {
+        animation: fadeIn 0.8s ease-out forwards;
+      }
+      @keyframes fadeIn {
+        from { opacity: 0; transform: translateY(20px); }
+        to { opacity: 1; transform: translateY(0); }
+      }
+      .-card {
+        @apply bg-white rounded-lg shadow-sm p-6 transition-all hover:shadow-md;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
